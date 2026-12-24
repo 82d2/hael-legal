@@ -17,6 +17,7 @@ In short: your fasting, cycle, and weight data stays with you, on your devices, 
 - Rest days you mark
 - The rhythm, if you set one: its days and its eating window (from hæl 5.2)
 - Lines you write back to a letter, kept on your device only (from the fifth edition of hæl, 5.0)
+- Whether you said fasting is new to you, kept on your device only, so the hours hæl suggests start short (from hæl 5.2)
 - The names of the last twelve time zones your phone was in, kept on your device only, so a day you recorded stays the same day when you travel (from hæl 5.2)
 - Streaks, preferences, and settings, including whether to keep weight numbers out of sight
 - Whether the full experience has been purchased
