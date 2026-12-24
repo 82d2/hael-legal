@@ -1,6 +1,6 @@
 # Consumer Health Data Privacy Policy
 
-**hæl** — last updated November 14, 2026
+**hæl** — last updated December 24, 2026
 
 ---
 
