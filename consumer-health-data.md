@@ -13,6 +13,7 @@ This policy is for residents of Washington, Nevada, Connecticut, and other state
 - Your usual weight for each day of your cycle, calculated on the device from your own entries, used to show where your body usually carries water
 - Optional profile details you give: height, and gender
 - Fasting history: start and end times, durations, and completion
+- Rest days you mark
 - The rhythm, if you set one: its days and its eating window (from hæl 5.2)
 
 From version 5.2, hæl does not read heart rate. Earlier versions could read resting heart rate from Apple Health, on the phone and only when the weekly letter was opened. It was never stored or sent.
