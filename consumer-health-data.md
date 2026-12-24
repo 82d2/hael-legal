@@ -1,6 +1,6 @@
 # Consumer Health Data Privacy Policy
 
-**hæl** — last updated November 14, 2026
+**hæl** — last updated December 24, 2026
 
 ---
 
@@ -13,7 +13,10 @@ This policy is for residents of Washington, Nevada, Connecticut, and other state
 - Your usual weight for each day of your cycle, calculated on the device from your own entries, used to show where your body usually carries water
 - Optional profile details you give: height, and gender
 - Fasting history: start and end times, durations, and completion
-- Resting heart rate, read from Apple Health
+- Rest days you mark
+- The rhythm, if you set one: its days and its eating window (from hæl 5.2)
+
+From version 5.2, hæl does not read heart rate. Earlier versions could read resting heart rate from Apple Health, on the phone and only when the weekly letter was opened. It was never stored or sent.
 
 ## Where it comes from
 
@@ -30,7 +33,7 @@ On your device, in your own iCloud account if iCloud is enabled, on your paired 
 
 ## Sharing and sale
 
-hæl does not sell consumer health data. Your cycle, weight, fasting, and heart rate records are not shared with anyone. From hæl 5.0.1 that includes the analytics provider named in the main privacy policy (TelemetryDeck): nothing about fasting, weight, the cycle, or Apple Health is sent to it, not even that a fast began or a weight was recorded. Before 5.0.1, TelemetryDeck received such events (that a fast began, was completed, or ended early, that a rest day or a weight was recorded, that Apple Health was connected), each with its time and the install's pseudonymous identifier, never how long, what weight, period dates, phases, or heart rate. The purchase provider (RevenueCat) receives no consumer health data. The purchase provider (RevenueCat) receives no consumer health data.
+hæl does not sell consumer health data. Your cycle, weight, and fasting records are not shared with anyone. From hæl 5.0.1 that includes the analytics provider named in the main privacy policy (TelemetryDeck): nothing about fasting, weight, the cycle, or Apple Health is sent to it, not even that a fast began or a weight was recorded. Before 5.0.1, TelemetryDeck received such events (that a fast began, was completed, or ended early, that a rest day or a weight was recorded, that Apple Health was connected), each with its time and the install's pseudonymous identifier, never how long, what weight, period dates, phases, or heart rate. The purchase provider (RevenueCat) receives no consumer health data.
 
 hæl does not collect location data and does not use geofencing.
 
