@@ -1,6 +1,6 @@
 # Terms of Use
 
-**hæl** — last updated November 13, 2026
+**hæl** — last updated December 27, 2026
 
 ---
 
@@ -26,15 +26,15 @@ Fasting carries health risks. Consult a qualified healthcare provider before beg
 
 From the fifth edition of hæl (5.0), the full witness is offered in three forms, each bought through Apple with your Apple ID:
 
-- **a yearly subscription**, which may begin with a free trial of fourteen days for those Apple finds eligible;
+- **a yearly subscription**, which may begin with a free trial of fourteen days for those Apple finds eligible or with free time where hæl or a friend's code offers it (a month, from hæl 5.3);
 - **a monthly subscription**;
 - **a one-time purchase**, offered in the app's settings, which does not renew.
 
 The price of each, in your currency, is shown in the app and on Apple's purchase sheet before you buy.
 
-**Subscriptions renew automatically.** Payment is charged to your Apple ID when you confirm the purchase or, with a free trial, when the trial ends. A subscription renews for the same period and price unless it is cancelled at least 24 hours before the current period ends, and your Apple ID is charged for the renewal within the 24 hours before that period ends. You can turn off automatic renewal or cancel at any time in your Apple ID's subscription settings (on iPhone: Settings, your name, Subscriptions); cancelling takes effect at the end of the period already paid for. If you cancel during a free trial, nothing is charged. If a price changes, Apple tells you before it applies to you.
+**Subscriptions renew automatically.** Payment is charged to your Apple ID when you confirm the purchase or, with a free trial or a free month, when it ends. A subscription renews for the same period and price unless it is cancelled at least 24 hours before the current period ends, and your Apple ID is charged for the renewal within the 24 hours before that period ends. You can turn off automatic renewal or cancel at any time in your Apple ID's subscription settings (on iPhone: Settings, your name, Subscriptions); cancelling takes effect at the end of the period already paid for. If you cancel a free trial or a free month at least 24 hours before it ends, nothing is charged. If a price changes, Apple tells you before it applies to you.
 
-When a subscription or free trial ends without renewing, the features of the full witness close. Your fasts, weights, rest days and cycle records stay on your device and in your iCloud, as before.
+When a subscription, free trial or free month ends without renewing, the features of the full witness close. Your fasts, weights, rest days and cycle records stay on your device and in your iCloud, as before.
 
 A one-time purchase, in any version, stays unlocked on every device signed in to the same Apple ID, and it can be restored. Between hæl 4.5 and the fifth edition (5.0), the full witness was also offered free for fourteen days, once per Apple ID, as a free one-time purchase that charged nothing and did not renew.
 

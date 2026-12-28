@@ -1,6 +1,6 @@
 # Consumer Health Data Privacy Policy
 
-**hæl** — last updated December 24, 2026
+**hæl** — last updated December 27, 2026
 
 ---
 
@@ -35,7 +35,7 @@ On your device, in your own iCloud account if iCloud is enabled, on your paired 
 
 hæl does not sell consumer health data. Your cycle, weight, and fasting records are not shared with anyone. From hæl 5.0.1 that includes the analytics provider named in the main privacy policy (TelemetryDeck): nothing about fasting, weight, the cycle, or Apple Health is sent to it, not even that a fast began or a weight was recorded. Before 5.0.1, TelemetryDeck received such events (that a fast began, was completed, or ended early, that a rest day or a weight was recorded, that Apple Health was connected), each with its time and the install's pseudonymous identifier, never how long, what weight, period dates, phases, or heart rate. The purchase provider (RevenueCat) receives no consumer health data.
 
-hæl does not collect location data and does not use geofencing.
+hæl never asks for your phone's location and does not use geofencing. When hæl checks purchases, RevenueCat works out your country from your internet address and keeps only the country, as the main privacy policy describes. No health data goes with it.
 
 ## Consent
 
