@@ -139,7 +139,7 @@ You can export your fasting history as a CSV file, or a backup of your records a
 
 ## Deleting your data
 
-**In the app:** Settings > delete all data. This erases your fasting history, cycle data and period history, weight entries and readings, profile details, and preferences from the device and from iCloud Key-Value Storage. It also deletes any workout and dietary energy entries hæl wrote to Apple Health, and the weights it wrote there unless you choose to keep them. Period starts recorded in Apple Health are kept, because they may be part of your wider cycle history. You can remove them in the Health app. Health data written by other apps is never affected.
+**In the app:** Settings > delete all data. This erases your fasting history, cycle data and period history, weight entries and readings, profile details, and preferences from the device and from iCloud Key-Value Storage. It also deletes any workout and dietary energy entries hæl wrote to Apple Health, and the weights it wrote there unless you choose to keep them. Period starts recorded in Apple Health are kept, because they may be part of your wider cycle history. You can remove them in the Health app. Health data written by other apps is never affected. After a deletion, iCloud keeps only the time of the deletion and random identifiers, with no fasting, cycle or weight information, so that hæl on your other devices using the same iCloud account can erase its copy when it is next opened.
 
 **By deleting the app:** this removes on-device data. Data synced to iCloud Key-Value Storage may remain in your iCloud account, so use "delete all data" first if you want it removed everywhere.
 
