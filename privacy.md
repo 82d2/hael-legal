@@ -153,7 +153,7 @@ Residents of Washington, Nevada, Connecticut, and other states with consumer hea
 
 hæl is not directed at children under 13 and does not knowingly collect data from children.
 
-Where the law requires it, hæl asks Apple for your age range. The range stays on your device and is never sent to anyone: hæl keeps only whether use of the app may be counted, and the day it asked. If the range is under 13, or isn't given, hæl sends no usage events to TelemetryDeck, and doesn't tell RevenueCat which pages were shown or where a purchase began. RevenueCat still receives its random identifier and the details it needs to make purchases and restore them work.
+Where the law requires it, hæl asks Apple for your age range. The range stays on your device and is never sent to anyone: hæl keeps only whether use of the app may be counted, and the day it asked. Once Apple tells hæl that the range is under 13, or that it isn't given, hæl sends no more usage events to TelemetryDeck, and no longer tells RevenueCat which pages were shown or where a purchase began. RevenueCat still receives its random identifier and the details it needs to make purchases and restore them work.
 
 ## Changes to this policy
 
