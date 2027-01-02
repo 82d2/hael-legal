@@ -40,6 +40,8 @@ A one-time purchase, in any version, stays unlocked on every device signed in to
 
 Purchases and subscriptions are processed by Apple under its terms. Refunds are requested from and handled by Apple under its refund policy.
 
+**In the United Kingdom.** You buy from Apple Distribution International Ltd., as [Apple's terms for the UK](https://www.apple.com/legal/internet-services/itunes/uk/terms.html) set out. Under those terms Apple sends a reminder every six months for a monthly subscription, and two before each yearly renewal: one thirty to forty days before the last day to cancel, one five to ten days before. You can withdraw from a subscription within fourteen days of starting it, of a free trial or free month ending, and of each yearly renewal. To withdraw, go to your Apple Account, then Purchase History, choose the subscription and "Withdraw Transaction". Apple makes the refund; after a free trial or a renewal it may keep a share for the days already used. This doesn't limit any right the law gives you.
+
 ## Intellectual property
 
 All content in hæl, including text, prose, design, illustrations, and software, is the property of KI-GEN Studios LLC. You may not reproduce, distribute, or create derivative works from it without written permission.

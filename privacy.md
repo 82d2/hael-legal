@@ -28,7 +28,7 @@ In short: your fasting, cycle, and weight data stays with you, on your devices, 
 
 **In your iCloud account.** If iCloud is enabled, hæl syncs your fasting history and the rest days you mark, with the random IDs of any you delete, between your own devices using iCloud Key-Value Storage. Weight entries (with the random IDs of any you delete), last period start date, cycle length, and which myth the cycle's parables are on sync the same way unless you connect Apple Health for them. Once you do, hæl stops copying them to iCloud, removes what it stored there, and Apple Health keeps them in sync instead. Each fast and weight in iCloud also carries when it was last changed. Every weight reading and the history of period start dates stay on your device only and are never copied to iCloud. From hæl 5.2, the rhythm syncs this way too: its days, its eating window, when it changed, whether you answered hæl's question after a week away, and which kind of device wrote it, with a random device ID. This data lives in your iCloud account under Apple's terms. KI-GEN Studios LLC cannot access it. hæl does not use CloudKit or any server of its own.
 
-**Between your iPhone and Apple Watch.** The current fast, streak, total fasts, suggested duration, cycle day and phase, whether the full experience has been purchased, and when any free time ends are sent directly from your iPhone to your paired Apple Watch using Apple's WatchConnectivity framework.
+**Between your iPhone and Apple Watch.** The current fast, streak, total fasts, suggested duration, cycle day and phase, whether the full experience has been purchased, and when any free time ends are sent directly from your iPhone to your paired Apple Watch using Apple's WatchConnectivity framework. When you begin or end a fast on your Apple Watch, that tap, its time and the hours chosen are sent directly from your Apple Watch to your iPhone the same way.
 
 ## Apple Health (HealthKit)
 
@@ -139,7 +139,7 @@ You can export your fasting history as a CSV file, or a backup of your records a
 
 ## Deleting your data
 
-**In the app:** Settings > delete all data. This erases your fasting history, cycle data and period history, weight entries and readings, profile details, and preferences from the device and from iCloud Key-Value Storage. It also deletes any workout and dietary energy entries hæl wrote to Apple Health, and the weights it wrote there unless you choose to keep them. Period starts recorded in Apple Health are kept, because they may be part of your wider cycle history. You can remove them in the Health app. Health data written by other apps is never affected.
+**In the app:** Settings > delete all data. This erases your fasting history, cycle data and period history, weight entries and readings, profile details, and preferences from the device and from iCloud Key-Value Storage. It also deletes any workout and dietary energy entries hæl wrote to Apple Health, and the weights it wrote there unless you choose to keep them. Period starts recorded in Apple Health are kept, because they may be part of your wider cycle history. You can remove them in the Health app. Health data written by other apps is never affected. After a deletion, iCloud keeps only the time of the deletion and random identifiers, with no fasting, cycle or weight information, so that hæl on your other devices using the same iCloud account can erase its copy when it is next opened.
 
 **By deleting the app:** this removes on-device data. Data synced to iCloud Key-Value Storage may remain in your iCloud account, so use "delete all data" first if you want it removed everywhere.
 
@@ -152,6 +152,8 @@ Residents of Washington, Nevada, Connecticut, and other states with consumer hea
 ## Children
 
 hæl is not directed at children under 13 and does not knowingly collect data from children.
+
+Where the law requires it, hæl asks Apple for your age range. The range never leaves your device. If it is under 13, or isn't given, hæl stops sending usage events. RevenueCat still receives its random identifier and what it needs for purchases to work.
 
 ## Changes to this policy
 
